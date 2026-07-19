@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dude Support AI - Your Academic Companion</title>
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <img class="logo-img" src="logo.png" alt="Dude Support AI Logo">
+                    <div class="logo-text">
+                        <h2>Dude Support</h2>
+                        <span>AI Companion</span>
+                    </div>
+                </div>
+                <button class="close-sidebar-btn" id="closeSidebarBtn">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="new-chat-container">
+                <button class="new-chat-btn" id="newChatBtn">
+                    <i class="fa-solid fa-plus"></i> New Session
+                </button>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <h3>Recently Asked</h3>
+                    <ul class="preset-list" id="recentlyAskedList">
+                        <li style="padding: 10px 12px; font-size: 13px; color: var(--text-muted); list-style: none;">No recent questions</li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <h3>Resources & Links</h3>
+                    <div id="sidebarPresetsContainer"></div>
+                </div>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="status-panel">
+                    <div class="status-indicator offline" id="statusIndicator"></div>
+                    <span class="status-text" id="statusText">Offline Demo Mode</span>
+                </div>
+                <button class="settings-btn" id="openSettingsBtn">
+                    <i class="fa-solid fa-gear"></i> Settings
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-main">
+            <!-- Header -->
+            <header class="chat-header">
+                <div class="header-left">
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <div class="header-title">
+                        <h1>Dude Support AI</h1>
+                        <p class="subtitle">Hii students , how can i help you ?</p>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <button class="theme-toggle" id="themeToggleBtn" title="Toggle Light/Dark Theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <button class="info-btn" id="infoBtn" title="About Dude Support AI">
+                        <i class="fa-solid fa-circle-info"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Chat Messages Container -->
+            <div class="chat-messages" id="chatMessages">
+                <!-- Welcome/Onboarding Message -->
+                <div class="welcome-screen" id="welcomeScreen">
+                    <img class="welcome-logo" src="logo.png" alt="Dude Support AI Logo">
+                    <h2>Welcome to Dude Support AI!</h2>
+                    <p>I'm here to help you understand academic concepts, build study plans, review assignments, write
+                        professional resumes, and much more. Let's learn together!</p>
+
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                            <h3>Educational Guidance</h3>
+                            <p>I focus on teaching you the core concepts step-by-step rather than just giving direct
+                                answers.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="card-icon"><i class="fa-solid fa-list-check"></i></div>
+                            <h3>Structured Responses</h3>
+                            <p>Responses include standard sections: Summary, Explanation, Steps, Examples, and Tips.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                            <h3>Diverse Subjects</h3>
+                            <p>Get help with Math, Programming, English, Career Guidance, and Time Management.</p>
+                        </div>
+                    </div>
+
+                    <div class="suggestion-pills" id="suggestionPillsContainer">
+                        <!-- Dynamic categories and buttons will be injected here by app.js -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Controls -->
+            <div class="chat-input-area">
+                <div class="quick-helpers">
+                    <button class="helper-chip" data-prompt="where is library"><i
+                            class="fa-solid fa-book-open"></i> Where is Library?</button>
+                    <button class="helper-chip" data-prompt="how can i pay my fees"><i
+                            class="fa-solid fa-credit-card"></i> Pay Fees</button>
+                    <button class="helper-chip" data-prompt="where is lab"><i
+                            class="fa-solid fa-flask"></i> Where is Lab?</button>
+                    <button class="helper-chip" data-prompt="what are the subjects in b.tech"><i
+                            class="fa-solid fa-graduation-cap"></i> B.Tech Subjects</button>
+                    <button class="helper-chip" data-prompt="Create a daily revision schedule for exam preparation."><i
+                            class="fa-solid fa-clock"></i> Revision Schedule</button>
+                    <button class="helper-chip"
+                        data-prompt="Explain how to write a strong introduction paragraph for an academic essay."><i
+                            class="fa-solid fa-pen"></i> Essay Intro Help</button>
+                </div>
+                <div class="input-wrapper">
+                    <textarea class="chat-input" id="chatInput"
+                        placeholder="Ask a question or select a preset/helper..." rows="1"></textarea>
+                    <button class="send-btn" id="sendBtn" title="Send Message">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div class="input-footer">
+                    <span>Dude Support AI is committed to academic integrity. I guide and explain; I do not write
+                        graded coursework.</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Settings Modal -->
+    <div class="modal" id="settingsModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Configuration Settings</h2>
+                <button class="modal-close" id="closeSettingsModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="settings-group">
+                    <label for="engineModeSelect">AI Interaction Mode / Provider</label>
+                    <select id="engineModeSelect">
+                        <option value="demo">Local Simulated Agent (Offline Demo)</option>
+                        <option value="gemini">Google Gemini API</option>
+                        <option value="openai">OpenAI API</option>
+                        <option value="anthropic">Anthropic Claude API</option>
+                        <option value="openrouter">OpenRouter API (Universal Hub)</option>
+                        <option value="ollama">Ollama (Local LLM Server)</option>
+                    </select>
+                    <p class="setting-desc">Choose whether to run in offline simulation mode or connect to a live LLM
+                        API endpoint.</p>
+                </div>
+
+                <div class="settings-group" id="apiKeyGroup" style="display: none;">
+                    <label for="apiKeyInput" id="apiKeyLabel">API Key</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="apiKeyInput" placeholder="Enter API key...">
+                        <button type="button" class="toggle-password" id="togglePasswordBtn">
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+                    </div>
+                    <p class="setting-desc" id="apiKeyHelp">This key is stored only in your local browser storage.</p>
+                </div>
+
+                <div class="settings-group" id="apiModelGroup" style="display: none;">
+                    <label for="apiModelInput">Model Identifier</label>
+                    <input type="text" id="apiModelInput" placeholder="e.g., gpt-4o, claude-3-5-sonnet-20240620">
+                    <p class="setting-desc" id="modelHelp">Specify the specific model tag to send requests to.</p>
+                </div>
+
+                <div class="settings-group" id="apiEndpointGroup" style="display: none;">
+                    <label for="apiEndpointInput">Custom Endpoint URL</label>
+                    <input type="text" id="apiEndpointInput"
+                        placeholder="e.g., http://localhost:11434/v1/chat/completions">
+                    <p class="setting-desc">Optional. Override the default API base URL for custom gateways or local
+                        Ollama instances.</p>
+                </div>
+
+                <div class="settings-group">
+                    <label for="studentNameInput">Personalization Name (Optional)</label>
+                    <input type="text" id="studentNameInput" placeholder="e.g., Alex">
+                    <p class="setting-desc">Used to personalize responses if specified.</p>
+                </div>
+
+                <div class="settings-group">
+                    <label for="studentMajorInput">Course/Major (Optional)</label>
+                    <input type="text" id="studentMajorInput" placeholder="e.g., Computer Science">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="cancelSettingsBtn">Cancel</button>
+                <button class="btn btn-primary" id="saveSettingsBtn">Save Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Information Modal (About) -->
+    <div class="modal" id="infoModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>About Dude Support AI</h2>
+                <button class="modal-close" id="closeInfoModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3>Core Mission</h3>
+                <p>To provide high-quality educational support, explain complex topics step-by-step, and foster
+                    independent learning. The system helps you learn and prepare for challenges in your academic and
+                    professional path.</p>
+
+                <h3>Areas of Support</h3>
+                <ul>
+                    <li><strong>Academics:</strong> Programming, Math, Essay reviews, Citation checks.</li>
+                    <li><strong>Administration & Technical:</strong> LMS guidance, enrollment questions,
+                        troubleshooting.</li>
+                    <li><strong>Career Planning:</strong> Resumes, cover letters, and interview coaching.</li>
+                </ul>
+
+                <h3>Important Notice</h3>
+                <div class="warning-alert">
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                    <span>This assistant is designed to support learning. It will not write or complete graded
+                        assignments for you, which complies with academic integrity standards.</span>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="closeInfoModalBtn">Got it</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

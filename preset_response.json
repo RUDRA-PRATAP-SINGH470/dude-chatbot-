@@ -1,0 +1,164 @@
+{
+  "math": {
+    "question": "solve this math problem: find the roots of the quadratic equation 2x² - 5x + 3 = 0.",
+    "buttonText": "🧮 Math Step-by-Step",
+    "category": "Study & Academics",
+    "summary": "The roots of the equation 2x² - 5x + 3 = 0 are x = 1.5 and x = 1.",
+    "explanation": "A quadratic equation is of the form ax² + bx + c = 0. We can find its roots by using the quadratic formula: x = (-b ± √(b² - 4ac)) / 2a. The term under the square root, (b² - 4ac), is called the discriminant (D) and determines the nature of the roots.",
+    "steps": [
+      "**Identify coefficients:** a = 2, b = -5, c = 3.",
+      "**Calculate discriminant (D):** D = b² - 4ac = (-5)² - 4(2)(3) = 25 - 24 = 1.",
+      "**Check roots nature:** Since D > 0, we have two real and distinct roots.",
+      "**Apply formula:** x = (-(-5) ± √1) / (2 * 2) = (5 ± 1) / 4.",
+      "**Solve first root:** x₁ = (5 + 1) / 4 = 6/4 = 1.5.",
+      "**Solve second root:** x₂ = (5 - 1) / 4 = 4/4 = 1."
+    ],
+    "example": "The equation factorizes as (2x - 3)(x - 1) = 0. Setting each factor to zero gives x = 1.5 and x = 1.",
+    "tips": "Always check your answers by substituting the root back into the original equation: 2(1)² - 5(1) + 3 = 2 - 5 + 3 = 0. It matches!"
+  },
+  "study_plan": {
+    "question": "help me design a weekly study plan. i am a cs freshman studying calculus, programming, and physics.",
+    "buttonText": "📅 CS Study Planner",
+    "category": "Study & Academics",
+    "summary": "A balanced weekly plan targeting 15 hours of focused, distributed study across your major subjects.",
+    "explanation": "Effective study plans rely on spaced repetition and active learning, prioritizing difficult tasks (Calculus and Programming) when your energy levels are highest.",
+    "steps": [
+      "**Monday & Thursday (Calculus - 4 hrs total):** Study active concepts (limits, derivatives) for 1.5 hrs; spend 30 mins solving practice problems.",
+      "**Tuesday & Friday (Programming - 4 hrs total):** Write small scripts or work on lab tasks for 1.5 hrs; debug and read documentation for 30 mins.",
+      "**Wednesday & Saturday (Physics - 4 hrs total):** Work through theory summaries for 1 hr; perform active recall questions on formulas for 1 hr.",
+      "**Sunday (Revision & Reset - 3 hrs):** Consolidate notes using Cornell Summaries, self-test on weekly topics, and set goals for the next week."
+    ],
+    "example": "Use a Google Calendar or physical planner with block color codes: Red for Calculus, Blue for Programming, Purple for Physics.",
+    "tips": "Use the Pomodoro technique (25 minutes study, 5 minutes break). Avoid studying for 5 hours straight; spacing study sessions increases long-term retention."
+  },
+  "resume": {
+    "question": "give me a checklist for improving my cv/resume for a junior web developer internship.",
+    "buttonText": "💼 Resume Checklist",
+    "category": "Career & Interview",
+    "summary": "A structured checklist focusing on tech stack, project outcomes, and professional format layout.",
+    "explanation": "As an intern candidate, your resume should emphasize projects and technical capabilities rather than years of work experience. Use action verbs and highlight results.",
+    "steps": [
+      "**Header & Contact:** Clean layout containing GitHub link, LinkedIn, professional email, and portfolio URL.",
+      "**Technical Skills:** Group by category (Frontend: HTML/CSS/JS/React; Tools: Git/Webpack; Backend: Node.js/SQL).",
+      "**Projects Section:** Detail 2-3 web projects. Use the STAR method (Situation, Task, Action, Result) for bullet points.",
+      "**Education:** Degrees, relevant courses (Algorithms, Web Design), and graduation timeline."
+    ],
+    "example": "Instead of writing 'Built a website,' write: 'Developed a responsive task management web app using React and LocalStorage, reducing user navigation steps by 20%.'",
+    "tips": "Keep your resume strictly to 1 page. Export it as a PDF so the formatting stays perfect on the recruiter's screen."
+  },
+  "active_recall": {
+    "question": "what is active recall and how do I use it?",
+    "buttonText": "🧠 Active Recall Study Method",
+    "category": "Study & Academics",
+    "summary": "Active recall is a learning strategy that forces your brain to retrieve information from memory rather than passively reviewing notes.",
+    "explanation": "When you read textbook pages, your brain recognizes the information, creating an illusion of competence. Active recall requires your brain to search its long-term database to retrieve facts, which significantly strengthens neural pathways.",
+    "steps": [
+      "**Create questions:** As you read, write down questions instead of copying facts.",
+      "**Close the book:** Hide all reference material.",
+      "**Retrieve:** Answer your questions aloud, write down answers, or map them mentally.",
+      "**Check & Correct:** Open the book and verify what you missed, focusing your study on gaps."
+    ],
+    "example": "Use flashcard applications (like Anki) or write outline questions for a chapter and write out answers on a blank paper (blurting).",
+    "tips": "Review flashcards right before they would naturally slip from memory. This leverages Spaced Repetition for maximum memory retention."
+  },
+  "interview_prep": {
+    "question": "can you give me tips to prepare for an software engineering internship interview?",
+    "buttonText": "💼 Interview Prep Tips",
+    "category": "Career & Interview",
+    "summary": "Preparation should focus on data structures, system patterns, and behavioral STAR-format stories.",
+    "explanation": "Software engineering interviews assess both technical capability (problem solving, clean coding) and behavioral alignment (teamwork, troubleshooting).",
+    "steps": [
+      "**Master Core Concepts:** Revisit arrays, hash maps, binary trees, recursion, and search algorithms.",
+      "**Mock Coding:** Practice writing clean code on whiteboard or editors without syntax autocompletes.",
+      "**STAR Stories:** Prepare 3 behavioral stories: handling code failures, teamwork conflict, and major learning moments.",
+      "**Ask Questions:** Prepare 2 thoughtful questions for the engineering team about their workflows."
+    ],
+    "example": "During code exercises, always speak your thoughts aloud: 'First, I will validate the input bounds, then build a map...'",
+    "tips": "Focus on explaining your trade-offs (space vs. time complexity) rather than just writing the fastest solution in silence."
+  },
+  "revision_schedule": {
+    "question": "create a daily revision schedule for exam preparation.",
+    "buttonText": "⏰ Daily Revision Schedule",
+    "category": "Study & Academics",
+    "summary": "A structured daily schedule divided into three high-focus Pomodoro blocks.",
+    "explanation": "A successful daily routine balances focus blocks with cognitive recovery pauses to maximize consolidation of study materials.",
+    "steps": [
+      "**Block 1 (Morning - 08:30 to 11:30):** Study the most difficult academic content. 3 Pomodoro sessions with active recall quiz questions.",
+      "**Block 2 (Afternoon - 13:30 to 15:30):** Problem solving, coding exercises, or mathematical equation practices.",
+      "**Block 3 (Evening - 17:00 to 19:00):** Revision check, summarize new chapters using Cornell method, and formulate tomorrow's cues."
+    ],
+    "example": "Use app blockers on your phone during Blocks 1 & 2 to eliminate notifications.",
+    "tips": "Ensure you get 7-8 hours of sleep. Sleep is the phase where short-term memories consolidate into stable long-term memories."
+  },
+  "library": {
+    "question": "where is library",
+    "buttonText": "📚 Library Location",
+    "category": "College & Campus",
+    "summary": "The Central Library is located on the 2nd and 3rd floors of the Academic Block A.",
+    "explanation": "The library hosts over 50,000 physical books, journals, and digital workstations. It features quiet zones, group discussion rooms, and high-speed Wi-Fi.",
+    "steps": [
+      "**Location:** Academic Block A (near the main entrance).",
+      "**2nd Floor:** Main circulation desk, fiction/non-fiction books, and humanities section.",
+      "**3rd Floor:** Science, engineering, technology journals, and silent research rooms."
+    ],
+    "example": "Opening hours:\n- Weekdays: 8:00 AM - 10:00 PM\n- Weekends: 9:00 AM - 5:00 PM",
+    "tips": "Carry your student ID card at all times. Group study rooms can be booked online via the student portal."
+  },
+  "fees": {
+    "question": "how can i pay my fees",
+    "buttonText": "💳 Fee Payment",
+    "category": "College & Campus",
+    "summary": "Fees can be paid online via the Student Portal or offline at the Accounts Office block.",
+    "explanation": "The university accepts online payments through Net Banking, Credit/Debit Cards, and UPI, as well as offline demand drafts or bank challans.",
+    "steps": [
+      "**Online Method:** Log in to your student portal, navigate to the 'Fees & Dues' tab, click 'Pay Online', select your payment method, and complete the transaction.",
+      "**Offline Method:** Visit the Accounts Office (Finance Block, Ground floor), collect the Bank Challan, pay at the on-campus bank branch, and submit the counterfoil back to the Accounts Office."
+    ],
+    "example": "Challan Submission window:\n- Monday to Friday: 10:00 AM - 2:00 PM",
+    "tips": "Always download and keep the digital receipt immediately. A late fee is charged if dues are unpaid after the 15th of each semester."
+  },
+  "labs": {
+    "question": "where is lab",
+    "buttonText": "🔬 Laboratories",
+    "category": "College & Campus",
+    "summary": "Laboratories are distributed across the Science Block C and the Engineering Block D.",
+    "explanation": "Labs are specialized by department. Chemistry and Physics labs are in Block C, while Computer Science, Electrical, and Mechanical labs are in Block D.",
+    "steps": [
+      "**Computer Science Labs:** Located on the 3rd Floor, Engineering Block D (D-301 to D-308).",
+      "**Physics & Chemistry Labs:** Ground floor and 1st floor of Science Block C.",
+      "**Mechanical & Workshop Labs:** Ground floor of Block D and the adjacent workshop annex."
+    ],
+    "example": "Lab rules:\n- Closed footwear is mandatory.\n- Lab coats are required for chemistry and physics labs.",
+    "tips": "Check your schedule for assigned lab numbers. Always save your files on your personal cloud or drive as lab machines auto-wipe after reboot."
+  },
+  "teachers": {
+    "question": "who are the teachers",
+    "buttonText": "👨‍🏫 Faculty Directory",
+    "category": "College & Campus",
+    "summary": "Key departments are headed by highly experienced faculty members.",
+    "explanation": "Student Support AI maintains directory details for our department heads and main coordinators.",
+    "steps": [
+      "**Computer Science & Engineering:** Dr. Sarah Jenkins (Office: D-204, Email: s.jenkins@college.edu)",
+      "**Mathematics & Calculus:** Prof. Robert Chen (Office: C-112, Email: r.chen@college.edu)",
+      "**Physics & Material Sciences:** Dr. Elena Rostova (Office: C-205, Email: e.rostova@college.edu)",
+      "**Academic Counselor:** Mrs. Linda Miller (Office: Admin Block Office 12, Email: counselor@college.edu)"
+    ],
+    "example": "Teacher consultation hours:\n- CSE Dept: Tuesdays & Thursdays, 2:00 PM - 4:00 PM\n- Science Dept: Mondays, Wednesdays & Fridays, 11:00 AM - 1:00 PM",
+    "tips": "It's best to email the teacher 24 hours in advance to secure an appointment during their consultation hours."
+  },
+  "subjects": {
+    "question": "what are the subjects in b.tech",
+    "buttonText": "📖 B.Tech Subjects",
+    "category": "College & Campus",
+    "summary": "B.Tech covers core engineering disciplines, basic sciences, and technical electives across 8 semesters.",
+    "explanation": "The Bachelor of Technology (B.Tech) program consists of foundation courses in the first year, core departmental subjects in the second and third years, and specialized electives and projects in the final year.",
+    "steps": [
+      "**First Year (Sem 1 & 2):** Engineering Mathematics, Engineering Physics, Engineering Chemistry, Basic Electrical & Electronics, Programming for Problem Solving, Engineering Graphics, Environmental Sciences.",
+      "**Second Year (Sem 3 & 4):** Data Structures, Discrete Mathematics, Digital Electronics, Computer Organization, Object-Oriented Programming (Java/C++), Operating Systems, Database Management Systems (DBMS).",
+      "**Third Year (Sem 5 & 6):** Design & Analysis of Algorithms, Formal Languages & Automata Theory, Software Engineering, Computer Networks, Web Technologies, Artificial Intelligence, Compiler Design.",
+      "**Fourth Year (Sem 7 & 8):** Information Security, Cloud Computing, Machine Learning, Major Capstone Projects, Industrial Internships, and Technical Electives."
+    ],
+    "example": "Curriculum Structure:\n- Theory Lectures (L) + Tutorials (T)\n- Practical Laboratories (P) + Project Work",
+    "tips": "First-year subjects are common for all branches (CSE, ECE, ME, CE). Branch-specific core subjects begin from the third semester onwards."
+  }
+}
